@@ -52,7 +52,7 @@ public class LeaveService {
                 Math.toIntExact(ChronoUnit.DAYS.between(startDate, endDate) + 1);
         casualLeaveBalances.computeIfPresent(employeeId, (k,currentValue)->currentValue - numberOfDays);
 
-        log.info("leave requested for employee {}, for {} days", employeeId,numberOfDays);
+        log.info("leave applied for employee {}, for {} days", employeeId,numberOfDays);
 
         return new LeaveApplicationResult(
                 UUID.randomUUID().toString(),
