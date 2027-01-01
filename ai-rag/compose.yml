@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: ai-rag-postgres
+    ports:
+      - "6002:5432"
+    environment:
+      POSTGRES_DB: ragdb
+      POSTGRES_USER: airag
+      POSTGRES_PASSWORD: airag
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+  pgadmin_data:
