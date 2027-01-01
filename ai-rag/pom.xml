@@ -65,12 +65,6 @@
             <artifactId>spring-ai-pdf-document-reader</artifactId>
             <version>2.1.0</version>
         </dependency>
-        <!-- Automatically starts Docker Compose services during local development -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-docker-compose</artifactId>
-            <scope>runtime</scope>
-        </dependency>
     </dependencies>
     <dependencyManagement>
         <dependencies>
